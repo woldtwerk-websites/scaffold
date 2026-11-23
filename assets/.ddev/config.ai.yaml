@@ -8,4 +8,3 @@ hooks:
         ln -sfn ../misc/ai/plans .opencode/plans
         if [ -d .claude/skills ] && [ ! -L .claude/skills ]; then rm -rf .claude/skills; fi
         ln -sfn ../.agents/skills .claude/skills
-        if [ ! -e CLAUDE.md ] || [ -L CLAUDE.md ]; then ln -sfn AGENTS.md CLAUDE.md; fi

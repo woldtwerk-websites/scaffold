@@ -1,28 +1,126 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
+    "canvas-component-composability": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-component-composability/SKILL.md",
+      "computedHash": "a7418105ad02491234b9d7ceb1ff8990a522ef46f9807b891e4fd21809076f9c"
+    },
+    "canvas-component-definition": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-component-definition/SKILL.md",
+      "computedHash": "4bafade996bbf55e28f87f4996244e55eb2cc966f72c37e7490cf529bf19e714"
+    },
+    "canvas-component-metadata": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-component-metadata/SKILL.md",
+      "computedHash": "e59aeb5f9ff1a75949dc7895564789f4fbb8537440be4e59a33372135c8c800e"
+    },
+    "canvas-component-push": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-component-push/SKILL.md",
+      "computedHash": "cca458ad5c4e1cdd8a0f372e0963488800ad63f2a68de393a2ab23a615ffd654"
+    },
+    "canvas-component-utils": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-component-utils/SKILL.md",
+      "computedHash": "c90c2846ddc7951c2f91114024f040053d906c1402c4b2afc2d9cdbee6120501"
+    },
+    "canvas-content-templates": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-content-templates/SKILL.md",
+      "computedHash": "8a51be6d4dff69a809538441e731855c1c5d82071995e414cca4ba08bd6e0dfe"
+    },
+    "canvas-data-fetching": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-data-fetching/SKILL.md",
+      "computedHash": "b2237ded07ff55e02b6078b9e24ecb4700963d8d16c60e29d5a1a85bcbeedafb"
+    },
+    "canvas-design-decomposition": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-design-decomposition/SKILL.md",
+      "computedHash": "92f59aae0f51867f030a49a65b08f8e50d173cb19bf81e3d3062774bc9b8a1da"
+    },
+    "canvas-headless": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-headless/SKILL.md",
+      "computedHash": "c21b4e6d3510f7fac5ca0e75798919895e0cc7e597db939c9b9725c3c20ca92e"
+    },
+    "canvas-navigation-components": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-navigation-components/SKILL.md",
+      "computedHash": "5fb3b20c0b95a8bc20f1887b5983ebe2827cd46bf0fecffe80d3f0b7e9e48ee7"
+    },
+    "canvas-page-definition": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-page-definition/SKILL.md",
+      "computedHash": "854e18de99e27c19c212218f9a71b7007e81da76501672a2ff15e160b7a70a18"
+    },
+    "canvas-regions": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-regions/SKILL.md",
+      "computedHash": "8ec77e5185521f7da4d74ef4f71b574001a33dcfcc28175243cdddcfde69e93a"
+    },
+    "canvas-styling-conventions": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-styling-conventions/SKILL.md",
+      "computedHash": "2a4d9e8301f3ff361bd92fd2a950db68ad1be68fdfa479435d3e7a82778e93da"
+    },
+    "canvas-workbench": {
+      "source": "drupal-canvas/skills",
+      "commit": "ee67425e1ab22420749b13dfb5934da5cb776f44",
+      "sourceType": "github",
+      "skillPath": "skills/canvas-workbench/SKILL.md",
+      "computedHash": "31a19ee601f71cac6c59d682f6433abac38306e6c4d612049d28c508dd1b4578"
+    },
     "ddev-expert": {
       "source": "madsnorgaard/drupal-agent-resources",
       "sourceType": "github",
       "skillPath": ".claude/skills/ddev-expert/SKILL.md",
-      "computedHash": "587de15bc875abb635eabf0571669d8e79204a7b41065999053eed3e471e04ac"
+      "computedHash": ""
     },
     "drupal": {
       "source": "./misc/ai/skills/drupal",
       "sourceType": "local",
-      "computedHash": "d403fe29479f9545ce046b665dffc66e884652437157c2d3d060677427165b1b"
+      "computedHash": ""
     },
     "drupal-expert": {
       "source": "madsnorgaard/drupal-agent-resources",
       "sourceType": "github",
       "skillPath": ".claude/skills/drupal-expert/SKILL.md",
-      "computedHash": "9e1eba4980c3526e525ab05a357d24e2650e119a5c13f1326f16cdc230b6e8fb"
+      "computedHash": ""
     },
     "drupal-security": {
       "source": "madsnorgaard/drupal-agent-resources",
       "sourceType": "github",
       "skillPath": ".claude/skills/drupal-security/SKILL.md",
-      "computedHash": "463f31c58f5d24d7cf81306b8b5b28e47b2c21be4867cdf6e7c5af115566b158"
+      "computedHash": ""
     }
   }
 }

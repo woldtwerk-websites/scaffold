@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/woldtwerk-websites/scaffold/compare/v1.7.0...v1.8.0) (2026-11-30)
+
+
+### Features
+
+* automerge lock file maintenance and drop the duplicate Drupal patch rule ([c53a88a](https://github.com/woldtwerk-websites/scaffold/commit/c53a88a5867a963b5ef86221da400d3102c64b31))
+
 ## [1.7.0](https://github.com/woldtwerk-websites/scaffold/compare/v1.6.2...v1.7.0) (2026-11-21)
 
 

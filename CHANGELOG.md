@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.0](https://github.com/woldtwerk-websites/scaffold/compare/v1.8.0...v1.9.0) (2026-11-30)
+
+
+### Features
+
+* :sparkles: add canvas skills ([e068027](https://github.com/woldtwerk-websites/scaffold/commit/e06802700271fc8bfda007863b92fe082d8d4459))
+
 ## [1.8.0](https://github.com/woldtwerk-websites/scaffold/compare/v1.7.0...v1.8.0) (2026-11-30)
 
 

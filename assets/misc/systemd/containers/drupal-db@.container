@@ -6,7 +6,7 @@ Requires=drupal-db-volume@%i.service drupal-tmp-volume@%i.service
 After=drupal-db-volume@%i.service drupal-tmp-volume@%i.service
 
 [Container]
-Image=docker.io/library/mariadb:12@sha256:4aaf88b3106382c8c18e49f0cec60267be618fc22f858c4503afb2a2555afed3
+Image=docker.io/library/mariadb:12@sha256:627879448e584e4483ca080e2278c504e222324a745185b4e313a4e9a5ae3bba
 ContainerName=%i__db
 Pod=drupal@.pod
 EnvironmentFile=%h/.config/%i/.env
